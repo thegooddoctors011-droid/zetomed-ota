@@ -1,6 +1,6 @@
 {
-  "version": "1.0.11",
-  "url": "https://github.com/thegooddoctors011-droid/zetomed-ota/releases/download/ota-1.0.11/com.zetomed.app_1.0.11.zip",
-  "sha256": "9539df7793aa6b2baea01d1b0d257e6cb458fe492e75fa0a8e49b2b22434699a",
-  "signature": "TFRgYidn7nJnN8G6fkjct5mbW7W2/3O/vxvTtlleTMzYPVonZRbI6DKkwPP/ImGVVUOYR/xZgaCJp4MzV+sYBQ=="
+  "version": "1.0.12",
+  "url": "https://github.com/thegooddoctors011-droid/zetomed-ota/releases/download/ota-1.0.12/com.zetomed.app_1.0.12.zip",
+  "sha256": "ec258c42819671e540b6a26b17dc4421350921a74b83bf41e8e1c3066c320b61",
+  "signature": "l1qIEFc24A4uM6eYW/+943+XS4/FW7IIuTr0ddkl87oky+xAgVGXbLfRy+MkSGj2a6+RWHPrMT3ASyeKYkX9Aw=="
 }
