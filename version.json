@@ -1,11 +1,11 @@
 {
   "appId": "com.zetomed.app",
-  "version": "1.0.17",
-  "url": "https://github.com/thegooddoctors011-droid/zetomed-ota/releases/download/ota-1.0.17/com.zetomed.app_1.0.17.zip",
-  "checksum": "05e6f4bb422907e3af7aeb0819efeaaefdd19eacc21925f18a01cef9b6027687",
-  "sha256": "05e6f4bb422907e3af7aeb0819efeaaefdd19eacc21925f18a01cef9b6027687",
-  "minNativeVersion": "1.0.14",
+  "version": "1.0.18",
+  "url": "https://github.com/thegooddoctors011-droid/zetomed-ota/releases/download/ota-1.0.18/com.zetomed.app_1.0.18.zip",
+  "checksum": "836a8446b74dfe9e6f53b074397f2f746344fc284878c2f7213f51b282ea2b36",
+  "sha256": "836a8446b74dfe9e6f53b074397f2f746344fc284878c2f7213f51b282ea2b36",
+  "minNativeVersion": "1.0.15",
   "signatureAlgorithm": "Ed25519",
-  "signature": "lQtsIOwRYmjbw+NoNCHocoRPPqjDQDIVsEr8ffroSaGFv90CpgzKysi5/4Nqz3f0W6UaIyGEEueJQvdyvdGMAw==",
-  "signatureV2": "+o6rK4cA8iYTO3Ly5UYhbQX3+/HogDX7svK9/sm+Vss3xmUp44NLhK9q9qQZ0LjZaQZYNd6aU0UIHBQECOv6Bg=="
+  "signature": "8hTEs87+qUtK2Ds9H+Rkc59YtkppVm9UGR4Xur2s7ny04aLtPj1Qpjhp6LxUZdWZhlQgvR1SEkyX8Szzj+rGCw==",
+  "signatureV2": "3X3c3L/WJ7hUUXk2o12wOSMtXhi2sQDn5fUZ418Q7iO0SZQhVpCmn0BAqpOsZzZG3J4Z9ORxilZUp7Dv9FRKAg=="
 }
